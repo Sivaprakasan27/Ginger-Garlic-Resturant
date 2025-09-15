@@ -1,0 +1,356 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fefefe;
+}
+
+.main {
+  width: 100%;
+   height: 100vh;
+  background: linear-gradient(to top, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1) 50%),
+              url(https://www.creativefabrica.com/wp-content/uploads/2024/01/10/Restaurant-Web-Layout-Graphics-88222049-1.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+ 
+}
+.intro {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.intro h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px #000;
+}
+
+
+
+.intro p {
+  font-size: 20px;
+  color: #dddddd;
+}
+
+.lines {
+  color: #97f296;
+  font-size: 20px;
+  font-family: monospace;
+  list-style: none;
+  padding: 20px;
+  margin: 10px;
+  display:ruby;
+  text-align: center;
+  text-shadow: 1px 1px 5px #000;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+  background-color: rgba(0, 0, 0, 0.851);
+  z-index: 1000;
+  
+}
+
+.logo {
+  font-family: cursive;
+  color: #ebcc51;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+  
+}
+
+.menu ul li {
+  margin: 0 50px;
+}
+
+.menu ul li a {
+  font-family: monospace;
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+  color: #ffcc00;
+}
+
+.searchbar {
+  display: flex;
+  align-items: center;
+}
+
+.srch {
+    width: 250px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 3px;
+  border: none;
+}
+
+.btn {
+    width: 85px;
+  padding: 10px;
+  margin-left: 10px;
+  background-color: #ffcc00;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e6b800;
+}
+
+.intro {
+  text-align: center;
+  margin-top: 160px;
+}
+
+.intro h1 {
+    font-family: cursive;
+  font-size: 100px;
+  color: #ffffff;
+  text-shadow: 0px 15px 10px #000;
+}
+
+.intro p {
+    font-family:monospace;
+  font-size: 20px;
+  color: #97f296;
+  text-shadow: 0px 10px 10px #000;
+}
+
+.menu-section {
+  padding: 40px 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1) 50%),
+              url(https://www.creativefabrica.com/wp-content/uploads/2024/02/26/Restaurant-Web-Layout-Design-Graphics-91877765-1.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-section h2 {
+    font-family:cursive;
+   font-size: 48px;
+  color: #ffcc00;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  text-shadow: 0px 10px 10px #000;
+}
+.menu-section h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffcc00;
+  text-shadow: 0px 10px 10px #000;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;   
+  font-size: 20px;  
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 12px;
+  justify-content: space-between;
+}
+
+.item img {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.item h3 {
+  font-family: monospace;
+  margin-top: 10px;
+  color: #abcc58;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+  height: 48px;
+  width: 198px;
+
+}
+
+#aboutus {
+  background: url('https://img.pikbest.com/wp/202346/depicting-digitally-created-depiction-of-a-restaurant-and-coffee-shop-interior-adorned-with-lush-greenery_9626752.jpg!bw700') no-repeat center/cover;
+   padding: 80px 20px;
+  color: #d7ded2;
+  font-size: 25px;
+  text-align:justify;
+  font-family: monospace;
+}
+
+#aboutus h2 {
+  font-family: cursive;
+  font-size: 48px;
+  text-shadow: 0px 10px 10px #000;
+  color: #ffcc00;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+#aboutus h2::after {
+  content:"";
+  text-shadow: 0px 10px 10px #000;
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffcc00;
+  margin: 10px auto 0;
+  border-radius: 5px;
+}
+
+.about-text {
+  max-width: 900px;
+  margin: auto;
+
+  line-height: 1.8;
+  text-align: justify;
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.about-text ul.values {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.about-text ul.values li {
+  font-size: 30px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #d5ffb0;
+}
+
+
+
+.contact-section {
+ 
+ width: 100%;
+   height: 100vh;
+   background: url('https://img.pikbest.com/wp/202346/depicting-digitally-created-depiction-of-a-restaurant-and-coffee-shop-interior-adorned-with-lush-greenery_9626752.jpg!bw700') no-repeat center/cover;
+   display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+ padding: 60px 20px;
+}
+
+.contact-section h2 {
+  font-family: cursive;
+  font-size: 48px;
+  text-shadow: 0px 10px 10px #000;
+  color: #ffcc00;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+#contact h2::after{
+    content: "";
+    display: block;
+    width: 200px;
+    height: 4px;
+    background-color: #ffcc00;
+    margin: 10px ;
+    border-radius: 5px;
+    text-shadow: 0px 10px 10px #000;
+}
+
+
+.contact-form {
+    width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 30px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+    padding: 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+}
+
+.contact-form .btn {
+    font-family: monospace;
+    width:50%;
+    font-size: 18px;
+  background-color: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form .btn:hover {
+  background-color: #e6b800;
+}
+
+.footer{
+    background-color: #111;
+    color: #f6eeee;
+    padding-inline-start: 30px 20px;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 0px;
+
+    
+}
+.footer-copy{
+    margin: 0px;
+    font-family: monospace;
+    color: #e4d8d8;
+    font-size: 15px;
+    height: 50px;
+    text-align: center;
+}   
